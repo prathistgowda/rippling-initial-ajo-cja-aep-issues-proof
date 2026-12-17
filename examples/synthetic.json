@@ -1,0 +1,7 @@
+{
+  "note": "Synthetic only; use cleanFixture in src/engine.mjs",
+  "qualified": 100,
+  "sent": 80,
+  "suppressed": 15,
+  "held": 5
+}
